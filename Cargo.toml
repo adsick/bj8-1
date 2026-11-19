@@ -10,7 +10,8 @@ exclude = ["dist", "build", "assets", "credits"]
 members = ["mobile"]
 
 [profile.dev.package."*"]
-opt-level = 3
+opt-level = 1
+debug = true
 
 [profile.dev]
 opt-level = 1
@@ -33,7 +34,7 @@ strip = true
 
 [features]
 dev = [
-    "bevy/dynamic_linking",
+    # "bevy/dynamic_linking",
 ]
 
 # Bevy's default features are `2d`, `3d`, `ui` and `audio`. We take all of them except for `audio`, since it clashes with bevy_kira_audio.
@@ -43,6 +44,7 @@ bevy = { version = "0.20", default-features = false, features = [
     "2d",
     "3d",
     "ui",
+    "trace"
 ] }
 bevy_kira_audio = { version = "0.27" }
 bevy_asset_loader = { version = "0.28.0" }

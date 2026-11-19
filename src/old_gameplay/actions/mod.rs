@@ -1,9 +1,9 @@
 use bevy::math::Vec3Swizzles;
 use bevy::prelude::*;
 
-use crate::GameState;
 use super::actions::game_control::{GameControl, get_movement};
 use super::player::Player;
+use crate::GameState;
 
 mod game_control;
 

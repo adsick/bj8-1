@@ -7,11 +7,12 @@ use bevy::ecs::system::NonSendMarker;
 use bevy::prelude::*;
 use bevy::window::PrimaryWindow;
 use bevy::winit::WINIT_WINDOWS;
-use wordmix::MainPlugin;
 use std::io::Cursor;
 use winit::window::Icon;
+use wordmix::MainPlugin;
 
 fn main() {
+    println!("RUST_LOG: {:?}", std::env::var("RUST_LOG"));
     App::new()
         .insert_resource(ClearColor(Color::linear_rgb(0.4, 0.4, 0.4)))
         .add_plugins(

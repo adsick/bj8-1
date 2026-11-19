@@ -1,7 +1,7 @@
-use crate::GameState;
 use super::actions::Actions;
 use super::collision::CircleCollider;
 use super::game_object::GameObject;
+use crate::GameState;
 use crate::loading::TextureAssets;
 use bevy::prelude::*;
 

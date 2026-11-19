@@ -1,5 +1,5 @@
-use crate::GameState;
 use super::actions::{Actions, set_movement_actions};
+use crate::GameState;
 use crate::loading::AudioAssets;
 use bevy::prelude::*;
 use bevy_kira_audio::prelude::*;
